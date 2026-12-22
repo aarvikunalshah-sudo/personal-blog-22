@@ -1,0 +1,145 @@
+body{
+    font-family: arial, sans-serif;
+    margin: 0;
+    padding:0;
+    background-color:#ff0bb6e3;
+    color:black;
+}
+
+.header {
+    text-align: center;
+    background-color:#ffa010;
+    color:white;
+    padding:20px;
+    border-bottom: 4px solid#f5e872;
+}
+
+.header h1{
+    margin:0;
+    font-size:1.2en;
+}
+
+.navbar{
+    background-color:#f5e872;
+    padding:10px;
+    color: #f10b0b;
+    cursor:auto;
+}
+
+.navbar ul{
+    list-style: none;
+    margin:0;
+    padding:0;
+    display:flex;
+    justify-content: center;
+}
+
+.navbar li{
+    margin:0 15px;
+}
+
+.navbar a{
+    text-decoration: none;
+    color:white;
+    font-weight: bold;
+}
+
+.section {
+    padding: 20px;
+    margin:20px auto;
+    max-width: 800px;
+    background-color: #ffff;
+    border:1px solid #f5e872;
+    border-radius: 0px 4px 6px rgba(0,0,0,0.1);
+}
+
+.section h2{
+    color:#f5e872;
+    margin: top 0px;
+    border-bottom:2px solid #83c;
+    padding-bottom:5px;
+}
+
+.about-content{
+    display:flex;
+    align-items: center;
+    gap:20px;
+}
+
+.profile-img{
+    width:120px;
+    height:120px;
+    border-radius: 50%;
+    border: 3px solid #8dc5bc;
+}
+
+#achivements li{
+    background-color: #ff8f44;
+    padding: 8px;
+    margin:5px 0;
+    border-left: 5px solid #ffa010;
+}
+
+#achivements ul{
+   list-style-type: style type dot;
+   padding: 0;
+}
+
+table {
+    width:100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 5px solid #83c5be;
+}
+
+th, td{
+    padding:10px;
+    text-align: left;
+
+}.contact-form label{
+    display:block;
+    margin-top:10px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:97%;
+    margin-top: 5px;
+    padding:10px;
+    border:1px solid #83c5de;
+    border-radius: 5px;
+    font-size:1em;}
+
+    .contact-form button{
+        width: 100%;
+        background-color: #ffa010;
+        color:white;
+        font-weight: bold;
+        cursor:pointer;
+        margin-top: 5px;
+        padding:10px;
+        border:1px solid #83c5de;
+        border-radius: 5px;
+        font-size:1em;
+    }
+
+    .contact-form button:hover{
+        background-color:004c5be;
+    }
+
+    .footer{
+        text-align: center;
+        padding:10px;
+        background-color:#83c5de;
+        color:white;
+        font-size:0.9em
+    }
+
+    nav a:hover{
+    background-color: #8d79ff9c;
+    color: white;
+}
